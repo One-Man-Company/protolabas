@@ -1,0 +1,130 @@
+{
+  "id": "piktograma",
+  "grade": 1,
+  "subject": "matematika",
+  "subjectLabel": "Matematika",
+  "chipClass": "chip-sky",
+  "title": "Piktograma: kiek ko turime?",
+  "tagline": "Viena figūrėlė – vienas daiktas. Aukščiausias stulpelis – daugiausia.",
+  "icon": "📊",
+  "color": "sky",
+  "minutes": 10,
+  "curriculum": {
+    "program": "Matematikos bendroji programa (atnaujinta 2022 m.)",
+    "area": "Duomenys ir tikimybės",
+    "codes": [
+      "Matematika 24.4.1",
+      "Matematika B1.3"
+    ],
+    "note": "Statistinis tyrimas iki 20 vienetų, vienas požymis su trimis reikšmėmis; piktograma, kurioje simbolis = vienas stebinys, ir diagramos skaitymas atsakant į tyrimo klausimą. Pasiekimo kodas dviejų skaitmenų – matematikoje kodas yra sritis · pasiekimas · lygis (research/curriculum-grade1.md §0.3).",
+    "status": "privaloma"
+  },
+  "s1": [
+    "S1-01",
+    "S1-02",
+    "S1-07",
+    "S1-08",
+    "S1-09",
+    "S1-12",
+    "S1-13",
+    "S1-14",
+    "S1-16",
+    "S1-17",
+    "S1-18"
+  ],
+  "objectives": [
+    "Sudėlioti piktogramą, kai viena figūrėlė žymi vieną daiktą.",
+    "Rasti aukščiausią stulpelį neskaičiuojant visų figūrėlių.",
+    "Pasakyti, ką piktograma rodo apie surinktus daiktus."
+  ],
+  "outcome": "Per 6 piktogramos raundus vaikas bent 5 kartus teisingai parodo stulpelį, kuriame daugiausia figūrėlių, iš jų bent 3 kartus – kai dviejų stulpelių skaičiai skiriasi tik vienetu.",
+  "activities": [
+    {
+      "type": "talk",
+      "title": "Viena figūrėlė – vienas daiktas",
+      "text": "Surenkame daiktus ir dedame į stulpelius. Kiekviena figūrėlė žymi vieną daiktą, todėl aukščiausias stulpelis rodo, ko daugiausia.",
+      "visual": "📊",
+      "bullets": [
+        "Viena figūrėlė – vienas daiktas.",
+        "Aukštis rodo kiekį, ne plotis.",
+        "Skaičių po stulpeliu užrašome vėliau."
+      ]
+    },
+    {
+      "type": "sim",
+      "sim": "pictogram",
+      "title": "Sudėliok piktogramą",
+      "text": "Paliesk figūrėlę – ji užlips į savo stulpelį. Sudėk visas.",
+      "config": {
+        "mode": "build"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Trys stulpeliai: 6, 3 ir 4 figūrėlės. Kuriame daugiausia?",
+      "options": [
+        "Aukščiausiame",
+        "Viduriniame",
+        "Žemiausiame"
+      ],
+      "answer": 0,
+      "hint": "Neskaičiuok visų – palygink, kuris stulpelis aukštesnis.",
+      "explain": "Daugiausia yra ten, kur stulpelis aukščiausias – ten 6 figūrėlės."
+    },
+    {
+      "type": "sim",
+      "sim": "pictogram",
+      "title": "Perskaityk piktogramą",
+      "text": "Stulpeliai jau sudėlioti. Surask, kur daugiausia.",
+      "config": {
+        "mode": "read"
+      }
+    },
+    {
+      "type": "reflect",
+      "question": "Ką galima sužinoti iš piktogramos?",
+      "chips": [
+        "Ko daugiausia",
+        "Ko mažiausia",
+        "Kiek iš viso",
+        "Kuris stulpelis aukščiausias"
+      ],
+      "note": "Visi šie atsakymai teisingi. Piktograma rodo kiekius paveikslėliais."
+    }
+  ],
+  "teacher": {
+    "tikslas": "Piktogramos sudarymas ir skaitymas, kai viena figūrėlė žymi vieną daiktą.",
+    "priemones": [
+      "popieriaus juostelė su trimis stulpeliais",
+      "lipdukai arba sąvaržėlės",
+      "trys rūšys nedidelių daiktų (kubeliai, sagos, lapai)"
+    ],
+    "eiga": [
+      "Suberkite daiktus į krūvelę ir paklauskite, ko daugiausia, nieko neskaičiuodami.",
+      "Po vieną klijuokite lipduką į savo stulpelį ir garsiai skaičiuokite.",
+      "Palyginkite stulpelius: kuris aukščiausias, kuris žemiausias.",
+      "Leiskite vaikui atlikti modulį, tada su lipdukais pakartokite su kitais daiktais."
+    ],
+    "diferencijavimas": {
+      "pagalba": "Dvi kategorijos ir ne daugiau kaip 6 figūrėlės; klauskite tik „kur daugiausia“.",
+      "issukis": "Trys kategorijos, kurių du skaičiai skiriasi vienu, ir papildomas klausimas „kiek iš viso“."
+    },
+    "refleksija": "Klauskite: kaip iš piktogramos sužinai, ko daugiausia, neskaičiuodamas visko?"
+  },
+  "designNotes": {
+    "branduolineIdeja": "Piktogramoje viena figūrėlė žymi vieną daiktą, todėl aukščiausias stulpelis rodo daugiausiai.",
+    "simTipas": "manipulate",
+    "kognityvineApkrova": "Trys stulpeliai, vienas klausimas, viena figūrėlė – vienas lietimas. Skaičiai po stulpeliais rodomi tik po atsakymo.",
+    "ux": "Figūrėlės – neutralūs geometriniai ženklai su skirtinga forma, ne vien spalva. Taikiniai ≥48 px, jokio tempimo, jokio laikmačio.",
+    "evidence": [
+      "P13",
+      "P15",
+      "P10",
+      "P45",
+      "P43",
+      "P12",
+      "P03"
+    ],
+    "pastaba": "Simuliacija turi du režimus: „build“ – vaikas pats dėlioja figūrėles, „read“ – skaito jau sudėliotą piktogramą. Perkėlimo raundai sąmoningai susiaurina skirtumą iki vieno figūrėlės (P12)."
+  }
+}
