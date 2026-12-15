@@ -1,0 +1,134 @@
+{
+  "id": "kas-atsitiko-pirmiausia",
+  "grade": 1,
+  "subject": "lietuviu",
+  "subjectLabel": "Lietuvių kalba",
+  "chipClass": "chip-berry",
+  "title": "Kas atsitiko pirmiausia?",
+  "tagline": "Išklausyk istoriją ir sudėk tris paveikslėlius eilės tvarka",
+  "icon": "🎧",
+  "color": "berry",
+  "minutes": 8,
+  "curriculum": {
+    "program": "Lietuvių kalbos ir literatūros bendroji programa (atnaujinta 2022 m.)",
+    "area": "Kalbėjimas, klausymas ir sąveika",
+    "codes": [
+      "Lietuvių kalba 25.1.2",
+      "Lietuvių kalba 25.1.3"
+    ],
+    "note": "Klausymo supratimas ir pasakojimas chronologine seka. 13 priedo pasiekimo kodas yra trijų skaičių; 1–2 kl. lygmenyje šiai temai jis dar nepatvirtintas, todėl įrašyti tik 25.1.2–25.1.3 turinio numeriai.",
+    "status": "privaloma"
+  },
+  "s1": [
+    "S1-01",
+    "S1-02",
+    "S1-07",
+    "S1-08",
+    "S1-09",
+    "S1-12",
+    "S1-13",
+    "S1-14",
+    "S1-16",
+    "S1-17",
+    "S1-18"
+  ],
+  "objectives": [
+    "Išklausyti trumpą 3–4 sakinių istoriją ir suprasti, kas joje nutiko.",
+    "Sudėti tris paveikslėlius į teisingą seką: pirma, paskui, galiausia.",
+    "Pasakyti, kas istorijoje atsitiko pirmiausia."
+  ],
+  "activities": [
+    {
+      "type": "talk",
+      "title": "Pirma, paskui, galiausia",
+      "text": "Istorijoje įvykiai eina vienas po kito. Pirma kas nors atsitinka. Paskui nutinka kitas dalykas. Galiausia – paskutinis. Klausyk ir laikykis šios tvarkos.",
+      "visual": "🎧",
+      "bullets": [
+        "Pirma – Jonas atsikėlė.",
+        "Paskui – jis pavalgė.",
+        "Galiausia – nuėjo į mokyklą.",
+        "Klausyk, ir tvarka susidės pati."
+      ]
+    },
+    {
+      "type": "sim",
+      "sim": "storyorder",
+      "title": "Sudėk istorijos paveikslėlius",
+      "text": "Paklausyk istorijos ir sudėk paveikslėlius eilės tvarka.",
+      "config": {
+        "stories": ["breakfast", "flower", "plane"]
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Jonas atsikėlė, pavalgė ir nuėjo į mokyklą. Kas buvo PIRMA?",
+      "options": [
+        "Nuėjo į mokyklą",
+        "Atsikėlė",
+        "Pavalgė"
+      ],
+      "answer": 1,
+      "hint": "Klausyk dar kartą: nuo ko prasideda ryto istorija?",
+      "explain": "Pirma Jonas atsikėlė. Paskui jis pavalgė, o galiausia nuėjo į mokyklą."
+    },
+    {
+      "type": "sim",
+      "sim": "storyorder",
+      "title": "Klausyk atidžiau",
+      "text": "Klausyk atidžiau: šįkart eigos žodžių nebus.",
+      "config": {
+        "stories": ["rain", "drawing", "mushroom"]
+      }
+    },
+    {
+      "type": "reflect",
+      "question": "Kas tau padėjo suprasti, kas atsitiko pirma?",
+      "chips": [
+        "Įsivaizdavau istoriją",
+        "Klausiau dar kartą",
+        "Paveikslėliai padėjo",
+        "Prisiminiau panašų įvykį",
+        "Spėjau"
+      ],
+      "note": "Klausantis galima įsivaizduoti įvykius vieną po kito."
+    }
+  ],
+  "teacher": {
+    "tikslas": "Klausymo supratimas: vaikas išklauso 3–4 sakinių istoriją ir sudėlioja tris įvykius chronologine tvarka.",
+    "priemones": [
+      "3 paveikslėlių kortelės vienai istorijai (galima nupiešti ant popieriaus)",
+      "popieriaus lapas ir pieštukas",
+      "rami vieta klausymuisi"
+    ],
+    "eiga": [
+      "Perskaitykite vaikui trumpą istoriją ir paklauskite, kas atsitiko pirma.",
+      "Duokite tris korteles ir paprašykite sudėti jas iš kairės į dešinę.",
+      "Leiskite vaikui atlikti modulį ir klausykite, kaip jis aiškina savo seką.",
+      "Kartu sugalvokite savo trijų žingsnių istoriją apie rytą."
+    ],
+    "diferencijavimas": {
+      "pagalba": "Du įvykiai vietoj trijų; naudokite žodžius „pirma“ ir „paskui“; perskaitykite istoriją du kartus.",
+      "issukis": "Paprašykite papasakoti tą pačią istoriją nuo pabaigos iki pradžios."
+    },
+    "refleksija": "Klauskite: kaip supratai, kuris įvykis buvo pirmas? Kuris žodis istorijoje padėjo?"
+  },
+  "outcome": "Per 6 simuliacijos raundus vaikas bent 4 kartus teisingai sudėlioja tris paveikslėlius į įvykių seką (pirma – paskui – galiausia), iš jų bent 2 kartus – istorijoje be žodžių „pirma“ ir „paskui“.",
+  "designNotes": {
+    "branduolineIdeja": "Istorijos įvykiai turi tvarką: vienas eina po kito – pirma, paskui, galiausia.",
+    "simTipas": "build",
+    "kognityvineApkrova": "Ekrane – trys paveikslėlių kortelės ir trys langeliai su skaičiais 1–3; istorija girdima balse, jos teksto ekrane nėra. NĖRA: daugiau nei trijų kortelių, kelių istorijų vienu metu, rašytinių sakinių, laikmačio, taškų.",
+    "ux": "Kortelės ir langeliai ≥64 × 64 px (320 px ekrane), tarpai ≥8 px; emoji be smulkių detalių. Kortelė paliesta pasako savo įvykį, „🔊 Klausyk istorijos“ – ≥44 px. Klaida nurodo vietą ir ką istorija sako pirma; po trečios klaidos seka parodoma 3,6 s.",
+    "evidence": [
+      "P01",
+      "P06",
+      "P09",
+      "P10",
+      "P18",
+      "P39",
+      "P43",
+      "P45",
+      "P46"
+    ],
+    "pastaba": "Modulis dengia 25.1.2 (pasakojimas pagal paveikslėlius) ir 25.1.3 (pasakojimas chronologine seka) turinį. Pasiekimo kodas 13 priede yra trijų skaičių ir 1–2 kl. lygmenyje šiai temai dar nepatvirtintas (research/curriculum-2026-12.md §6), todėl curriculum.codes yra tik turinio numeriai. Antra simuliacija skiriasi ne sunkumu, o tuo, kad istorijoje nėra eigos žodžių – vaikas seką nustato iš pačių įvykių (S1-09 perkėlimas)."
+  }
+}
