@@ -1,0 +1,134 @@
+{
+  "id": "garsinta-knyga",
+  "grade": 1,
+  "subject": "lietuviu",
+  "subjectLabel": "Lietuvių kalba",
+  "chipClass": "chip-berry",
+  "title": "Įgarsinta paveikslėlių knyga",
+  "tagline": "Išklausyk istoriją, rask tris naujus žodžius ir juos įsimink",
+  "icon": "📚",
+  "color": "berry",
+  "minutes": 9,
+  "curriculum": {
+    "program": "Lietuvių kalbos ir literatūros bendroji programa (atnaujinta 2022 m.)",
+    "area": "Skaitymas, teksto supratimas ir literatūros bei kultūros pažinimas",
+    "codes": [
+      "Lietuvių kalba 25.2.3"
+    ],
+    "note": "Paveikslėlių istorija ir skaitmeninis tekstas: klausymasis, naujų žodžių atpažinimas paveikslėlyje ir sakinyje. 13 priedo pasiekimo kodas yra trijų skaičių, bet 1–2 kl. lygmenyje šiai temai dar nepatvirtintas, todėl įrašytas tik 25.2.3 turinio numeris.",
+    "status": "privaloma"
+  },
+  "s1": [
+    "S1-01",
+    "S1-02",
+    "S1-07",
+    "S1-08",
+    "S1-09",
+    "S1-12",
+    "S1-13",
+    "S1-14",
+    "S1-16",
+    "S1-17",
+    "S1-18"
+  ],
+  "objectives": [
+    "Išklausyti trumpą paveikslėlių istoriją ir suprasti, kas joje nutiko.",
+    "Rasti paveikslėlį, kuris atitinka išgirstą naują žodį.",
+    "Įsiminti tris naujus žodžius: snaigė, kepurė, pirštinė."
+  ],
+  "activities": [
+    {
+      "type": "talk",
+      "title": "Trys nauji žodžiai",
+      "text": "Knygoje išgirsi istoriją. Joje yra trys nauji žodžiai: snaigė, kepurė ir pirštinė. Naują žodį lengviau įsiminti, kai jį išgirsti ir pamatai.",
+      "visual": "📚",
+      "bullets": [
+        "Snaigė – balta ir krinta iš dangaus.",
+        "Kepurė – uždedama ant galvos.",
+        "Pirštinė – užmaunama ant rankos.",
+        "Klausyk ir rask paveikslėlį."
+      ]
+    },
+    {
+      "type": "sim",
+      "sim": "picturebook",
+      "title": "Knyga apie Joną",
+      "text": "Paklausyk istorijos ir kiekviename puslapyje rask pasakytą žodį.",
+      "config": {
+        "story": "jonas"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Kuris paveikslėlis yra kepurė?",
+      "options": [
+        "🧢",
+        "🧤",
+        "❄️"
+      ],
+      "answer": 0,
+      "hint": "Kepurė uždedama ant galvos.",
+      "explain": "🧢 yra kepurė. Jonas ją užsidėjo prieš eidamas į kiemą."
+    },
+    {
+      "type": "sim",
+      "sim": "picturebook",
+      "title": "Knyga apie Onutę",
+      "text": "Dabar istorija apie Onutę. Tie patys trys žodžiai – nauja istorija.",
+      "config": {
+        "story": "onute"
+      }
+    },
+    {
+      "type": "reflect",
+      "question": "Kuris žodis tau buvo naujas?",
+      "chips": [
+        "Snaigė",
+        "Kepurė",
+        "Pirštinė",
+        "Visi buvo pažįstami"
+      ],
+      "note": "Naujus žodžius gali kartoti, kai su suaugusiuoju skaitai knygą."
+    }
+  ],
+  "teacher": {
+    "tikslas": "Klausymo supratimas ir trijų naujų žodžių – snaigė, kepurė, pirštinė – įsiminimas iš įgarsintos paveikslėlių istorijos.",
+    "priemones": [
+      "šis modulis arba įgarsinta paveikslėlių knyga",
+      "tikra kepurė ir pirštinė (arba jų paveikslėliai)",
+      "popieriaus lapas ir spalvoti pieštukai snaigei nupiešti"
+    ],
+    "eiga": [
+      "Parodykite tris daiktus – kepurę, pirštinę ir nupieštą snaigę – ir kiekvieną įvardykite.",
+      "Leiskite vaikui atlikti modulį ir klausykite, kaip jis įvardija rastus paveikslėlius.",
+      "Atsiverskite knygoje puslapį, kur Jonas užsideda kepurę, ir paklauskite, kas bus toliau.",
+      "Po savaitės grįžkite prie trijų žodžių: paprašykite vaiko parodyti kepurę, pirštinę ir snaigę."
+    ],
+    "diferencijavimas": {
+      "pagalba": "Du paveikslėliai vietoj trijų, istoriją paklausykite du kartus ir pirmiausia raskite vieną žodį.",
+      "issukis": "Paprašykite vaiko savais žodžiais papasakoti istoriją ir pavartoti visus tris naujus žodžius."
+    },
+    "refleksija": "Kur dar namie ar kieme gali pamatyti snaigę, kepurę ir pirštinę? Kuris žodis buvo naujas?"
+  },
+  "outcome": "Per 6 simuliacijos puslapius vaikas bent 5 kartus (iš karto arba po antro bandymo) randa paveikslėlį, kuris atitinka išgirstą naują žodį: snaigė, kepurė, pirštinė.",
+  "designNotes": {
+    "branduolineIdeja": "Naują žodį vaikas įsimena tada, kai jį išgirsta istorijoje, pamato paveikslėlyje ir išgirsta sakinyje.",
+    "simTipas": "match",
+    "kognityvineApkrova": "Ekrane – vienas puslapio užrašas, vienas garsinis mygtukas ir trys paveikslėlių kortelės. NĖRA: istorijos teksto ekrane, daugiau nei trijų pasirinkimų, kelių žodžių vienu metu, laikmačio, taškų.",
+    "ux": "Kortelės ≥64 × 64 px (320 px ekrane), tarpai ≥8 px; kortelė turi aria-label ir įvardijama balse. Garsinis mygtukas ≥44 px. Klaida rodo pasekmę; po antros – kita pagalbos rūšis (paryškinamas paveikslėlis), po trečios – paveikslėlis parodomas ir einama toliau.",
+    "evidence": [
+      "P01",
+      "P02",
+      "P04",
+      "P06",
+      "P09",
+      "P10",
+      "P18",
+      "P39",
+      "P43",
+      "P45",
+      "P46"
+    ],
+    "pastaba": "Modulis dengia 25.2.3 (paveikslėlių istorija, skaitmeninis tekstas). 13 priedo pasiekimo kodas yra trijų skaičių, bet 1–2 kl. lygmenyje šiai temai dar nepatvirtintas (research/curriculum-2026-12.md §6, 2 punktas), todėl curriculum.codes yra tik turinio numeris. Antra simuliacija keičia veikėją ir įvykių tvarką, bet palieka tuos pačius tris žodžius – tai perkėlimas (S1-09)."
+  }
+}
