@@ -6,6 +6,7 @@ import './shapes.js';
 import './measure.js';
 import './letters.js';
 import './reading.js';
+import './picturebook.js';
 import './seasons.js';
 import './plant.js';
 import './sorting.js';
