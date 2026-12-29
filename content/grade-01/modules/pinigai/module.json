@@ -1,0 +1,155 @@
+{
+  "id": "pinigai",
+  "grade": 1,
+  "subject": "matematika",
+  "subjectLabel": "Matematika",
+  "chipClass": "chip-sun",
+  "title": "Pinigai: 1 € ir 2 € monetos",
+  "tagline": "Sumokėk tikslią kainą monetomis ir suskaičiuok, kiek € yra piniginėje",
+  "icon": "🪙",
+  "color": "sun",
+  "minutes": 8,
+  "curriculum": {
+    "program": "Matematikos bendroji programa (atnaujinta 2022 m.)",
+    "area": "Skaičiai ir skaičiavimai",
+    "codes": [
+      "Matematika 24.1.2",
+      "Matematika A1.3"
+    ],
+    "note": "Euro monetų 1 € ir 2 € atpažinimas pagal vertę ir sumos sudėjimas keliais deriniais iki 5 €. Centai, banknotai ir grąža – kiti šio punkto žingsniai. Pasiekimo kodas A1.3 yra siūlymas (research/curriculum-2026-12.md §3).",
+    "status": "privaloma"
+  },
+  "s1": [
+    "S1-01",
+    "S1-02",
+    "S1-07",
+    "S1-08",
+    "S1-09",
+    "S1-12",
+    "S1-13",
+    "S1-14",
+    "S1-16",
+    "S1-17",
+    "S1-18"
+  ],
+  "objectives": [
+    "Atpažinti 1 € ir 2 € monetas pagal vertę.",
+    "Sumokėti nustatytą kainą (2–5 €) keliais monetų deriniais.",
+    "Suskaičiuoti piniginėje esančių monetų sumą."
+  ],
+  "activities": [
+    {
+      "type": "talk",
+      "title": "2 € – tai dvi monetos po 1 €",
+      "text": "Parduotuvėje už prekę mokame monetomis. Viena 2 € moneta verta tiek pat, kiek dvi monetos po 1 €. Todėl 3 € galima sumokėti ir 2 € + 1 €, ir 1 € + 1 € + 1 €. Kaina – tai sumokėtų monetų suma.",
+      "visual": "🪙",
+      "bullets": [
+        "2 € = 1 € + 1 €",
+        "3 € = 2 € + 1 €",
+        "4 € = 2 € + 2 € arba 2 € + 1 € + 1 €",
+        "5 € = 2 € + 2 € + 1 €"
+      ]
+    },
+    {
+      "type": "sim",
+      "sim": "money",
+      "title": "Parduotuvė: sumokėk tiksliai",
+      "text": "Paliesk monetą ir padėk ją ant prekystalio. Kai suma bus lygi kainai, viskas bus sumokėta.",
+      "config": {
+        "mode": "pay",
+        "prices": [
+          3,
+          4,
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Kurios monetos sudaro 3 €?",
+      "options": [
+        "2 € ir 2 €",
+        "2 € ir 1 €",
+        "1 € ir 1 €"
+      ],
+      "answer": 1,
+      "hint": "2 € ir dar 1 € – skaičiuok: 2, tada 3.",
+      "explain": "2 € ir 1 € sudaro 3 €. 1 € ir 1 € – tai tik 2 €."
+    },
+    {
+      "type": "sim",
+      "sim": "money",
+      "title": "Piniginė: kiek € yra?",
+      "text": "Suskaičiuok monetas piniginėje ir pasirink skaičių.",
+      "config": {
+        "mode": "wallet",
+        "purses": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "type": "reflect",
+      "question": "Kur gyvenime mokėjai monetomis?",
+      "chips": [
+        "Parduotuvėje",
+        "Kioske",
+        "Taupyklėje",
+        "Autobuse",
+        "Nemačiau"
+      ],
+      "note": "Moneta 2 € verta tiek pat, kiek dvi monetos po 1 €."
+    }
+  ],
+  "teacher": {
+    "tikslas": "1 € ir 2 € monetų atpažinimas pagal vertę ir sumos sudėjimas keliais deriniais iki 5 €.",
+    "priemones": [
+      "tikros 1 € ir 2 € monetos arba jų kortelės (po 5 kiekvienos)",
+      "popierinės kainų kortelės (2 €, 3 €, 4 €, 5 €)",
+      "taupyklė"
+    ],
+    "eiga": [
+      "Parodykite 2 € monetą ir paklauskite, kiek 1 € monetų reikia jai pakeisti, nieko nerašydami.",
+      "Užrašykite 3 € = 2 € + 1 € ir paprašykite vaiko surinkti tą patį derinį monetomis ant stalo.",
+      "Leiskite vaikui atlikti modulį, tada surengkite popierinę parduotuvę su 3–4 kainų kortelėmis.",
+      "Po savaitės grįžkite: vaikas su suaugusiuoju suskaičiuoja tikros piniginės monetas ir pasako sumą."
+    ],
+    "diferencijavimas": {
+      "pagalba": "Pradėkite nuo kainų, kurias sudaro vienos rūšies monetos (2 € = 2 €; 4 € = 2 € + 2 €), ir kiekvieną kartą garsiai skaičiuokite kartu.",
+      "issukis": "Duokite kainą 5 € ir paprašykite rasti du skirtingus derinius (2 € + 2 € + 1 € ir 2 € + 1 € + 1 € + 1 €) bei paaiškinti, kuris patogesnis."
+    },
+    "refleksija": "Klauskite: kaip sumokėtum 4 €, jei neturi 2 € monetos? Kur dar matai 1 € ir 2 € monetas?"
+  },
+  "outcome": "Per 6 simuliacijos raundus vaikas bent 5 kartus surenka tikslią kainą (2–5 €) iš 1 € ir 2 € monetų ir bent 2 kartus iš 3 teisingai įvardija piniginės sumą.",
+  "designNotes": {
+    "branduolineIdeja": "2 € moneta verta tiek pat, kiek dvi monetos po 1 €, todėl tą pačią sumą galima sudaryti įvairiai.",
+    "simTipas": "manipulate",
+    "kognityvineApkrova": "Viena kaina, tuščias prekystalis ir du monetų mygtukai (1 €, 2 €). Nėra centų, banknotų, grąžos, dviejų prekių, laikmačio ir balų. Piniginės raunde – trys skaičių mygtukai.",
+    "ux": "Monetų mygtukai ≥72 px, tarpai ≥12 px; moneta – apskritimas su užrašu ir be herbo detalių. Kaina, suma ir grįžtamasis ryšys tariami balse (lt-LT). Suma viršijus kainą – pasekmė skaičiumi (4 € daugiau už 3 €), o ne žodis „blogai“; po dviejų klaidų keičiama pagalba.",
+    "evidence": [
+      "P13",
+      "P08",
+      "P39",
+      "P10",
+      "P45",
+      "P43",
+      "P14",
+      "P16"
+    ],
+    "pastaba": "Modulis dengia 24.1.2 punkto dalį: 1 € ir 2 € monetų vertę ir sumos sudėjimą keliais deriniais iki 5 €. Centai, banknotai, dviejų kainų palyginimas ir grąža – vėlesni to paties punkto žingsniai, jų neliečiama dėl S1-01 ir P10. Pasiekimo kodas A1.3 – siūlymas (research/curriculum-2026-12.md §3)."
+  }
+}

@@ -4,23 +4,60 @@
   "subtitle": "Pirmi žingsniai: skaičiai, raidės, gamta, judesys ir saugus kelias",
   "age": "6–7 metai",
   "subjects": [
-    { "id": "lietuviu", "label": "Lietuvių kalba" },
-    { "id": "matematika", "label": "Matematika" },
-    { "id": "gamta", "label": "Gamtos mokslai" },
-    { "id": "visuomeninis", "label": "Visuomeninis ugdymas" },
-    { "id": "dorinis", "label": "Tikyba / etika" },
-    { "id": "muzika", "label": "Muzika" },
-    { "id": "choras", "label": "Choras" },
-    { "id": "fizinis", "label": "Fizinis ugdymas" },
-    { "id": "sokis", "label": "Šokis" },
-    { "id": "informatika", "label": "Informatika" },
-    { "id": "daile", "label": "Dailė" },
-    { "id": "technologijos", "label": "Technologijos" }
+    {
+      "id": "lietuviu",
+      "label": "Lietuvių kalba"
+    },
+    {
+      "id": "matematika",
+      "label": "Matematika"
+    },
+    {
+      "id": "gamta",
+      "label": "Gamtos mokslai"
+    },
+    {
+      "id": "visuomeninis",
+      "label": "Visuomeninis ugdymas"
+    },
+    {
+      "id": "dorinis",
+      "label": "Tikyba / etika"
+    },
+    {
+      "id": "muzika",
+      "label": "Muzika"
+    },
+    {
+      "id": "choras",
+      "label": "Choras"
+    },
+    {
+      "id": "fizinis",
+      "label": "Fizinis ugdymas"
+    },
+    {
+      "id": "sokis",
+      "label": "Šokis"
+    },
+    {
+      "id": "informatika",
+      "label": "Informatika"
+    },
+    {
+      "id": "daile",
+      "label": "Dailė"
+    },
+    {
+      "id": "technologijos",
+      "label": "Technologijos"
+    }
   ],
   "modules": [
     "skaiciai-iki-10",
     "sudetis-iki-10",
     "skaiciai-iki-20",
+    "pinigai",
     "formos-ir-simetrija",
     "matuoju-ilgi",
     "akmenu-zaidimas",
